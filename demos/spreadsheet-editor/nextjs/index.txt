@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[94970,[],"ClientSegmentRoot"]
+3:I[76903,["8120","static/chunks/818c7839-2fd9c8ea7754573f.js","6417","static/chunks/e4a58cca-ebee32a235340a85.js","4650","static/chunks/2f4b903e-4727436cbf4a2374.js","6676","static/chunks/b5cafae8-7cc6fc6389301c84.js","8763","static/chunks/69badfdb-b82381f6af4f7368.js","8736","static/chunks/51ee8d5d-9fcbd1ada9892121.js","629","static/chunks/b3b99a11-4aef540fbca091bb.js","4176","static/chunks/12cf7b60-65f2c1fa154696ac.js","3958","static/chunks/6f122b39-cf3c84740a7c340a.js","8403","static/chunks/8403-9dc281a741253eb8.js","8273","static/chunks/8273-bbe903b14dea26db.js","8470","static/chunks/8470-99a8e9559e99b352.js","2919","static/chunks/2919-c975c598f90c7dc9.js","7177","static/chunks/app/layout-dce7ff9aa8f5783f.js"],"default"]
+4:I[87555,[],""]
+5:I[31295,[],""]
+6:I[99543,["4345","static/chunks/app/not-found-cb184183d9891b01.js"],"default"]
+8:I[90894,[],"ClientPageRoot"]
+9:I[62919,["8120","static/chunks/818c7839-2fd9c8ea7754573f.js","6417","static/chunks/e4a58cca-ebee32a235340a85.js","4650","static/chunks/2f4b903e-4727436cbf4a2374.js","6676","static/chunks/b5cafae8-7cc6fc6389301c84.js","8763","static/chunks/69badfdb-b82381f6af4f7368.js","8736","static/chunks/51ee8d5d-9fcbd1ada9892121.js","629","static/chunks/b3b99a11-4aef540fbca091bb.js","4176","static/chunks/12cf7b60-65f2c1fa154696ac.js","3958","static/chunks/6f122b39-cf3c84740a7c340a.js","8403","static/chunks/8403-9dc281a741253eb8.js","8273","static/chunks/8273-bbe903b14dea26db.js","8470","static/chunks/8470-99a8e9559e99b352.js","2919","static/chunks/2919-c975c598f90c7dc9.js","8974","static/chunks/app/page-188784759c1c950c.js"],"default"]
+c:I[59665,[],"OutletBoundary"]
+f:I[59665,[],"ViewportBoundary"]
+11:I[59665,[],"MetadataBoundary"]
+13:I[26614,[],""]
+:HL["/demos/spreadsheet-editor/nextjs/_next/static/css/ef46db3751d8e999.css","style"]
+0:{"P":null,"b":"MgDCbw9rHMO0-24eaRwXF","p":"/demos/spreadsheet-editor/nextjs","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demos/spreadsheet-editor/nextjs/_next/static/css/ef46db3751d8e999.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L2",null,{"Component":"$3","slots":{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]},"params":{},"promise":"$@7"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L8",null,{"Component":"$9","searchParams":{},"params":"$0:f:0:1:1:props:children:1:props:params","promises":["$@a","$@b"]}],"$undefined",null,["$","$Lc",null,{"children":["$Ld","$Le",null]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","KP4NmQeTS03ffw5tENUJE",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],["$","$L11",null,{"children":"$L12"}]]}],false]],"m":"$undefined","G":["$13","$undefined"],"s":false,"S":true}
+7:{}
+a:{}
+b:{}
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+e:null
+12:[]
