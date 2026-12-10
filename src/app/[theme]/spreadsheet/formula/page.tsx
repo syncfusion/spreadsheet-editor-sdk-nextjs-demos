@@ -1,0 +1,114 @@
+'use client';
+import { SpreadsheetComponent, SheetsDirective, SheetDirective, ColumnsDirective, RangeDirective, RangesDirective, RowsDirective, RowDirective, CellsDirective, CellDirective, ColumnDirective } from '@syncfusion/ej2-react-spreadsheet';
+import { formulaData } from '../data';
+import { DefineNameModel } from '@syncfusion/ej2-spreadsheet/src/workbook/common';
+import '../spreadsheet.css';
+
+/**
+ * Formula sample
+ */
+
+function Formula() {
+    
+    let spreadsheet: SpreadsheetComponent;
+    const definedNames: DefineNameModel[] = [{
+        name: 'Profit', refersTo: '=F2:F11'
+    },
+    {
+        name: 'High', refersTo: '=D2:D11'
+    }]
+
+    function onCreated(): void {
+        spreadsheet.cellFormat({ fontWeight: 'bold', backgroundColor: '#279377', color: '#fff', textAlign: 'center', verticalAlign: 'middle', fontSize: '14px' }, 'A1:F1');
+        spreadsheet.cellFormat({ fontWeight: 'bold', backgroundColor: '#EEEEEE' }, 'A12:F15');
+        spreadsheet.numberFormat('0.00', 'F2:F11');
+    }
+
+    return (
+        <div className='control-pane'>
+            <div className='control-section spreadsheet-control'>
+                <SpreadsheetComponent showRibbon={false}
+                    ref={(ssObj) => { spreadsheet = ssObj }} definedNames={definedNames} created={onCreated.bind(this)} >
+                    <SheetsDirective>
+                        <SheetDirective name='Stock Details' selectedRange='F15'>
+                            <RangesDirective>
+                                <RangeDirective dataSource={formulaData}></RangeDirective>
+                            </RangesDirective>
+                            <RowsDirective>
+                                <RowDirective height={40}></RowDirective>
+                                <RowDirective index={11}>
+                                    <CellsDirective>
+                                        <CellDirective index={3} value='Average profit:'></CellDirective>
+                                        <CellDirective index={5} formula='=AVERAGE(Profit)' format='0.00'></CellDirective>
+                                    </CellsDirective>
+                                </RowDirective>
+                                <RowDirective height={25}>
+                                    <CellsDirective>
+                                        <CellDirective index={3} value='Maximum stock value:'></CellDirective>
+                                        <CellDirective index={5} formula='=MAX(High)' format='0.00'></CellDirective>
+                                    </CellsDirective>
+                                </RowDirective>
+                                <RowDirective height={25}>
+                                    <CellsDirective>
+                                        <CellDirective index={3} value='Minimum stock value:'></CellDirective>
+                                        <CellDirective index={5} formula='=MIN(E2:E11)'></CellDirective>
+                                    </CellsDirective>
+                                </RowDirective>
+                                <RowDirective height={25}>
+                                    <CellsDirective>
+                                        <CellDirective index={3} value='Non-profitable days:'></CellDirective>
+                                        <CellDirective index={5} formula='=COUNTIF(F2:F11,"<=0")'></CellDirective>
+                                    </CellsDirective>
+                                </RowDirective>
+                            </RowsDirective>
+                            <ColumnsDirective>
+                                <ColumnDirective width={100}></ColumnDirective>
+                                <ColumnDirective width={130}></ColumnDirective>
+                                <ColumnDirective width={140}></ColumnDirective>
+                                <ColumnDirective width={140}></ColumnDirective>
+                                <ColumnDirective width={130}></ColumnDirective>
+                                <ColumnDirective width={130}></ColumnDirective>
+                            </ColumnsDirective>
+                        </SheetDirective>
+                    </SheetsDirective>
+                </SpreadsheetComponent>
+            </div>
+            <div id="action-description">
+                <p>
+                    This sample demonstrates the analysis of a company's stock value for a certain period with formula and named range feature.
+                </p>
+            </div>
+            <div id="description">
+                <p>
+                    The <code>Spreadsheet</code> component provides a built-in calculation library that supports most commonly used
+                    formulas.
+                    In this demo, a formula is specified to a cell using the <code>formula</code> property. The ranges are specified
+                    using its name and its defined using <code>definedNames</code> property.
+                </p>
+                <p><strong>Key Features</strong></p>
+                <ul>
+                    <li><strong>Built-in formulas</strong> -  Perform calculations using a comprehensive set of Excel-compatible formulas and functions for mathematical, statistical, logical, text, and date operations.</li>
+                    <li><strong>Formula assistance</strong> - View Excel-like function suggestions, descriptions, syntax information, and argument details while entering formulas or through the Insert Function dialog.</li>
+                    <li><strong>Named ranges</strong> - Define meaningful names for cell ranges and use them in formulas to improve readability and simplify maintenance.</li>
+                    <li><strong>Automatic recalculation</strong> - Automatically updates formula results whenever dependent cell values change, ensuring calculations remain accurate.</li>
+                    <li><strong>Custom formulas</strong> - Create and use user-defined formulas to support application-specific calculation requirements.</li>
+                </ul>
+                <p>
+                    Learn how to apply built-in formulas and named ranges to perform spreadsheet calculations, as demonstrated in this sample.
+                </p>
+                <p><strong>Documentation Links</strong></p>
+                <ul>
+                    <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/react/formulas#supported-formulas">Built-in Formulas</a></li>
+                    <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/react/formulas#create-user-defined-functions--custom-functions">Custom Formulas</a></li>
+                    <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/react/formulas#named-ranges">Named Ranges</a></li>
+                </ul>
+                <p><strong>More Resources</strong></p>
+                <ul>
+                    <li><a target="_blank" href="https://ej2.syncfusion.com/react/documentation/api/spreadsheet/cell#formula">Formula API Reference</a></li>
+                    <li><a target="_blank" href="https://www.syncfusion.com/spreadsheet-editor-sdk/react-spreadsheet-editor">React Spreadsheet Editor Overview</a></li>
+                </ul>
+            </div>
+        </div>
+    )
+}
+export default Formula;
