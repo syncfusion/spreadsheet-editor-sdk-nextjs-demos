@@ -1182,10 +1182,12 @@ export default function Home({ children, theme
                             <div className="cnt-text">Hassle-free licensing</div>
                           </div>
                         </div>
-                        <Link href="https://www.syncfusion.com/downloads?tag=es-seo-ej2-react-demo-menu-trail" aria-label="Try it for free" legacyBehavior>
-                          <a style={{ color: '#ffff', textDecoration: 'none' }}>
-                            <div className="free-trial">TRY IT FOR FREE</div>
-                          </a>
+                        <Link
+                          href="https://www.syncfusion.com/downloads?tag=es-seo-ej2-react-demo-menu-trail"
+                          aria-label="Try it for free"
+                          style={{ color: '#ffff', textDecoration: 'none' }}
+                        >
+                          <div className="free-trial">TRY IT FOR FREE</div>
                         </Link>
                       </div>
                     </div>
