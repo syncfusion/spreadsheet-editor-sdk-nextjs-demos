@@ -1,0 +1,125 @@
+.tailwind3 .sb-reset-icon:before {
+    content: '\e7e7';
+}
+
+.tailwind3 .copycode::before {
+    content: '\e77c';
+    font-size: 25px;
+}
+
+/*Hide property pane */
+@media (max-width: 550px) {
+    .tailwind3 .sb-mobile-setting {
+        padding-top: 3px;
+    }
+    .tailwind3 .sb-content-toolbar {
+        padding: 9px 0px;
+    }
+}
+
+.tailwind3 .e-samplestatus.new.tree,
+.tailwind3 .e-samplestatus.update.tree,
+.tailwind3 .e-samplestatus.preview.tree {
+    margin: 0;
+    height: 22px;
+}
+
+.e-bigger.tailwind3 .e-samplestatus.new.tree,
+.e-bigger.tailwind3 .e-samplestatus.update.tree,
+.e-bigger.tailwind3 .e-samplestatus.preview.tree {
+    margin: 0 !important;
+}
+
+.tailwind3 .e-samplestatus.new,
+.tailwind3 .e-samplestatus.update,
+.tailwind3 .e-samplestatus.preview {
+    margin: 12px 0;
+    height: 22px;
+    margin-top: 0.5px;
+}
+
+.tailwind3 .sb-source-code-section .e-toolbar .e-toolbar-items {
+    vertical-align: middle;
+}
+
+.tailwind3 .sb-badge {
+    padding: 2px 8px;
+}
+
+.tailwind3 .sb-theme-studio a,
+.tailwind3 .toggle-active,
+.tailwind3 .sample-navigation>button:hover,
+.tailwind3 .sb-footer-links a,
+.tailwind3 .description-section a,
+.tailwind3 #action-description a {
+    color: #4f46e5;
+}
+
+.tailwind3 .sb-content-tab.e-tab>.e-nested>.e-tab-header>.e-items.e-toolbar-items>.e-toolbar-item>.e-tab-wrap>.e-text-wrap>.e-tab-text {
+    color: #374151 !important;
+}
+.tailwind3 #sb-header-text,
+.tailwind3 #header-theme-switcher,
+.tailwind3 .sb-component-name,
+.tailwind3 .sb-action-description,
+.tailwind3 .e-list-item.e-level-1 .e-text-content .e-list-text {
+    color: #111827 !important;
+}
+
+.tailwind3 .sb-lang-toggler-wrapper,
+.tailwind3 .sb-theme-switcher,
+.tailwind3 .sb-search-btn,
+.tailwind3 .sb-icon-Settings-Preferences,
+.tailwind3 #sb-left-back,
+.tailwind3 .e-list-group-item.e-level-1 .e-text-content .e-list-text {
+    color: #6b7280;
+}
+
+.tailwind3 .crumb-sample,
+.tailwind3 .description-section {
+    color: #374151 !important;
+}
+
+.tailwind3 .sample-navigation, .tailwind3 .sb-open-new-wrapper {
+    color: #6b7280;
+}
+.tailwind3 .sb-content-section {
+    background-color: transparent;
+}
+.tailwind3 .sb-download-splitter,
+.tailwind3 .sb-toolbar-splitter {
+    border-left: 1px solid #e5e7eb;
+}
+
+.tailwind3 .sb-icon-Home,
+.tailwind3 .sb-home-text,
+.tailwind3 .sb-bread-crumb .sb-bread-crumb-text>div {
+    color: #4b5563;
+}
+
+.tailwind3 .sb-left-pane .e-treeview .e-list-item.e-active>.e-fullrow,
+.tailwind3 .sb-left-pane .e-treeview .e-list-item.e-active.e-hover>.e-fullrow {
+    background-color: #e5e7eb;
+}
+
+.tailwind3 .sb-left-pane .e-listview .e-list-item.e-hover,
+.tailwind3 .sb-left-pane .e-treeview .e-list-item.e-hover>.e-fullrow {
+    background-color: #f9fafb;
+    border: none;
+}
+
+.tailwind3 .sb-left-pane .e-listview .e-list-item.e-active {
+    background-color: #e5e7eb;
+}
+
+.tailwind3 .sb-content-tab.e-tab>.e-nested>.e-tab-header>.e-items.e-toolbar-items>.e-toolbar-item.e-active>.e-tab-wrap>.e-text-wrap>.e-tab-text,
+.tailwind3 .sb-content-tab.e-tab>.e-nested>.e-tab-header>.e-items.e-toolbar-items>.e-toolbar-item>.e-tab-wrap>.e-text-wrap>.e-tab-text:hover,
+.tailwind3 .sb-search-result .e-list-group-item,
+.tailwind3 .sb-switch-popup li:first-child,
+.tailwind3 .control-name {
+    color: #4f46e5 !important;
+}
+
+.tailwind3 .sb-content-tab.e-tab>.e-nested>.e-tab-header>.e-items.e-toolbar-items>.e-indicator {
+    background: #4f46e5 !important;
+}
