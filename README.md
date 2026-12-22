@@ -16,7 +16,7 @@ npm install
 ### Step 2: Start the Local Development Server
 
 ```bash
-npm run dev
+npx serve
 ```
 
 This command starts the Next.js development server.
