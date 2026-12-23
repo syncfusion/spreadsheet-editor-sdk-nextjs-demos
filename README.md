@@ -1,18 +1,32 @@
-# spreadsheet-editor-sdk-react-nextjs-demos
+# spreadsheet-nextjs-samples
 
-React Nextjs sample demos showcasing the Syncfusion Spreadsheet Editor SDK.
+Next.js sample demos showcasing the Syncfusion React Spreadsheet Component.
 
 ## Prerequisites
-
-- Node.js (v18 or later)
+- Node.js (v18.17 or later)
 
 ## To Run the Samples
 
-1. Install dependencies and start the local server:
+### Step 1: Install Dependencies
 
 ```bash
 npm install
+```
+
+### Step 2: Start the Local Development Server
+
+```bash
 npx serve
 ```
 
-2. Open http://localhost:3000/demos/spreadsheet-editor/nextjs/tailwind3/spreadsheet/default in your browser to view the demos.
+This command starts the Next.js development server.
+
+### Step 3: Open the Samples in Your Browser
+
+Navigate to:
+
+```text
+http://localhost:3000/nextjs/tailwind3/spreadsheet/default
+```
+
+You can now explore and test the samples locally.
